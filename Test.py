@@ -1,6 +1,8 @@
 std_name = input("Enter your name - ")
 usn = input("Enter your USN - ")
 course = input("Enter your course - ") 
+cgpa = input("Enter your CGPA - ")
 print("Name -",std_name)
 print("USN -",usn)
 print("Course -",course)
+print("CGPA -",cgpa)
